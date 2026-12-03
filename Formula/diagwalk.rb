@@ -1,8 +1,8 @@
 class Diagwalk < Formula
   desc "Read archify diagrams in the terminal, and ask questions where you look"
   homepage "https://github.com/mh-mobile/diagwalk"
-  url "https://github.com/mh-mobile/diagwalk/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "98625e36a61a2f75319ffa8a6a8bedf38c8a5f82ad4af53a77043b385a67f34a"
+  url "https://github.com/mh-mobile/diagwalk/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "1cad1c06668ba1ddf2a02b65db8e13422d5cef6ef49623f30b7b5adc451202bb"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
