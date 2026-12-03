@@ -1,6 +1,6 @@
 # mh-mobile/homebrew-tap
 
-Homebrew tap for [RoamRun](https://github.com/mh-mobile/RoamRun) and [Reqcove](https://github.com/mh-mobile/reqcove).
+Homebrew tap for [RoamRun](https://github.com/mh-mobile/RoamRun), [Reqcove](https://github.com/mh-mobile/reqcove) and [diagwalk](https://github.com/mh-mobile/diagwalk).
 
 ```sh
 brew install --cask mh-mobile/tap/roamrun
@@ -21,4 +21,14 @@ from source and brings uv, which fetches mitmproxy on the first run:
 
 ```sh
 brew install mh-mobile/tap/reqcove
+```
+
+## diagwalk
+
+diagwalk reads archify diagrams in the terminal, as a skill for Claude Code and
+Codex. It is built from source; `brew info diagwalk` shows how to link the skill
+and register its MCP server:
+
+```sh
+brew install mh-mobile/tap/diagwalk
 ```
