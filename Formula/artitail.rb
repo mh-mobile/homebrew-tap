@@ -1,8 +1,8 @@
 class Artitail < Formula
   desc "Keep agent-made HTML, videos and slides, and browse them over Tailscale"
   homepage "https://github.com/mh-mobile/artitail"
-  url "https://github.com/mh-mobile/artitail/archive/refs/tags/v0.3.2.tar.gz"
-  sha256 "3a110434165ab2a0731d09761ac0f09b536706462586bcc555827cdfab16f9e1"
+  url "https://github.com/mh-mobile/artitail/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "5d9f6a6172891a63b8454c03ce27fa058ec806a2a366b6eb4fb600cc472a0fbd"
   license "MIT"
 
   depends_on "go" => :build
@@ -20,6 +20,7 @@ class Artitail < Formula
       The first start prints two login URLs (one per node) to
         #{var}/log/artitail.log
       Data and node keys live in ~/Library/Application Support/artitail.
+      Optional: `brew install ffmpeg` for video thumbnails rendered on the server.
 
       Connect an agent:
         claude mcp add --transport http artitail https://artitail.<tailnet>.ts.net/mcp
@@ -29,6 +30,7 @@ class Artitail < Formula
   service do
     run opt_bin/"artitail"
     keep_alive true
+    environment_variables PATH: std_service_path_env # finds ffmpeg for video thumbnails
     log_path var/"log/artitail.log"
     error_log_path var/"log/artitail.log"
   end
