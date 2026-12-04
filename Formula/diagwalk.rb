@@ -1,8 +1,8 @@
 class Diagwalk < Formula
   desc "Read archify diagrams in the terminal, and ask questions where you look"
   homepage "https://github.com/mh-mobile/diagwalk"
-  url "https://github.com/mh-mobile/diagwalk/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "1cad1c06668ba1ddf2a02b65db8e13422d5cef6ef49623f30b7b5adc451202bb"
+  url "https://github.com/mh-mobile/diagwalk/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "b2f61fd7b917571aa4dd24dc92f2f0fdc136059f8f91e19e5fdbad5f9060cf21"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
@@ -23,16 +23,11 @@ class Diagwalk < Formula
 
   def caveats
     <<~EOS
-      diagwalk is a skill for Claude Code and Codex. Link it where they look:
-        ln -s #{opt_pkgshare} ~/.claude/skills/diagwalk
-        ln -s #{opt_pkgshare} ~/.agents/skills/diagwalk
-
-      It needs archify (and Node.js):
-        npx -y skills@latest add https://archify.si --skill archify --agent claude-code --global --copy --yes
-
-      To let the agent see and point at your diagwalk window (MCP):
-        claude mcp add --scope user diagwalk -- #{opt_bin}/diagwalk mcp
-        codex mcp add diagwalk -- #{opt_bin}/diagwalk mcp
+      diagwalk is a skill for Claude Code and Codex, and needs archify (and Node.js).
+      To see what is still missing, run:
+        diagwalk doctor
+      It changes nothing, and prints the line that fixes each missing step
+      (archify, the skill links, the MCP registrations).
     EOS
   end
 
