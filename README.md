@@ -1,6 +1,6 @@
 # mh-mobile/homebrew-tap
 
-Homebrew tap for [RoamRun](https://github.com/mh-mobile/RoamRun), [Reqcove](https://github.com/mh-mobile/reqcove) and [diagwalk](https://github.com/mh-mobile/diagwalk).
+Homebrew tap for [RoamRun](https://github.com/mh-mobile/RoamRun), [Reqcove](https://github.com/mh-mobile/reqcove), [diagwalk](https://github.com/mh-mobile/diagwalk) and [ArtiTail](https://github.com/mh-mobile/artitail).
 
 ```sh
 brew install --cask mh-mobile/tap/roamrun
@@ -31,4 +31,15 @@ and register its MCP server:
 
 ```sh
 brew install mh-mobile/tap/diagwalk
+```
+
+## ArtiTail
+
+ArtiTail keeps agent-made HTML, videos and slides, and serves them on your
+tailnet, with an MCP server for agents. It is built from source and runs as a
+service; `brew info artitail` shows the first-run login and MCP setup:
+
+```sh
+brew install mh-mobile/tap/artitail
+brew services start artitail
 ```
