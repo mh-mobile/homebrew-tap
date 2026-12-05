@@ -1,8 +1,8 @@
 class Artitail < Formula
   desc "Keep agent-made HTML, videos and slides, and browse them over Tailscale"
   homepage "https://github.com/mh-mobile/artitail"
-  url "https://github.com/mh-mobile/artitail/archive/refs/tags/v0.22.1.tar.gz"
-  sha256 "0e3fb6060f592cdd8347a24670f80ab7837f599594ca0e1325edb798d74a53ad"
+  url "https://github.com/mh-mobile/artitail/archive/refs/tags/v0.22.2.tar.gz"
+  sha256 "572d2bd3b892355af3e69364c8f8846a21bc65b4fb2286a9bbab74899bd4ffbf"
   license "MIT"
 
   depends_on "go" => :build
