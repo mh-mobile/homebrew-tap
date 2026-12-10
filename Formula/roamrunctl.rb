@@ -1,8 +1,8 @@
 class Roamrunctl < Formula
   desc "Holds an iPhone's pairing and uses it over Tailscale; introduces a far Mac"
   homepage "https://github.com/mh-mobile/RoamRun"
-  url "https://github.com/mh-mobile/RoamRun/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "54c835148847ef61f77c993ab059bb70d80fa610d698e578af63bf2df907fc24"
+  url "https://github.com/mh-mobile/RoamRun/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "e219e5bec2475fa8155551f7e6a3736005b03ba20bbc435263b5e1e9c804f943"
   license "MIT"
   head "https://github.com/mh-mobile/RoamRun.git", branch: "main"
 

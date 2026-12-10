@@ -1,6 +1,6 @@
 cask "roamrun" do
-  version "0.14.0"
-  sha256 "db7e0166a90c0c7c67aabd1f2da29e41db9fff1280a130d839d29454a39b3f7a"
+  version "0.15.0"
+  sha256 "9a2a603511a88006571836e757f0c6566f89511a5de33a2594c840707caca4b4"
 
   url "https://github.com/mh-mobile/RoamRun/releases/download/v#{version}/RoamRun-#{version}.dmg"
   name "RoamRun"
